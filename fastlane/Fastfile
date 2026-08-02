@@ -11,7 +11,7 @@
 #
 
 default_platform(:ios)
-xcversion(version: "16.1")
+
 TEAMID = ENV["TEAMID"]
 GH_PAT = ENV["GH_PAT"]
 GITHUB_WORKSPACE = ENV["GITHUB_WORKSPACE"]
